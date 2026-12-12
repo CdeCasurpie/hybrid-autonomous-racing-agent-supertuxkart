@@ -1,0 +1,88 @@
+{
+  "status": "finished",
+  "settings": {
+    "track": "lighthouse",
+    "kart": "amanda",
+    "bot_kart": "random",
+    "kart_pool": null,
+    "avoid_duplicate_karts": true,
+    "show_names": false,
+    "laps": 1,
+    "num_karts": 1,
+    "difficulty": 2,
+    "seed": 187,
+    "player_slot": 0,
+    "reverse": false,
+    "width": 640,
+    "height": 360,
+    "tick_hz": 60,
+    "policy_hz": 30,
+    "rgb_hz": 30,
+    "quality": "sd",
+    "overlay": true,
+    "max_seconds": 125.0
+  },
+  "manifests": [
+    "artifacts/relevo-demo/agent.json"
+  ],
+  "slots": [
+    0
+  ],
+  "mode": "lock_step",
+  "engine": {
+    "distribution": "PySuperTuxKart2",
+    "distribution_version": "0.7.4+lookback.1",
+    "reference_commit": "dd70f6823f248ae1df2ce513839a9b2c8c940c39",
+    "native_version": "1.5",
+    "python": "3.11.16",
+    "platform": "Linux-7.2.11-arch1-1-x86_64-with-glibc2.44",
+    "render": true,
+    "display": false,
+    "motionblur": false,
+    "mlaa": false,
+    "coordinates": "X right, Y up, Z forward; rotation read is world-to-kart [w,x,y,z]",
+    "item_availability": "item list is not a guaranteed available-pickup/event list",
+    "bootstrap_steps": 1,
+    "optional_controls": {
+      "look_back": true
+    },
+    "quality": "sd",
+    "bot_implementation": "STK_builtin_AI_explicit_PlayerConfig",
+    "on_screen_names": false
+  },
+  "roster": [
+    {
+      "slot": 0,
+      "participant": "relevo",
+      "controller": "external",
+      "kart": "amanda",
+      "observed": true
+    }
+  ],
+  "results": [
+    {
+      "name": "relevo",
+      "slot": 0,
+      "finished": true,
+      "native_position": 1,
+      "finish_time": 35.946556091308594,
+      "overall_distance": 880.0093994140625,
+      "timing": {
+        "calls": 1229,
+        "host_latency": {
+          "mean_ms": 69.60045698047193,
+          "p95_ms": 191.57114060000137,
+          "max_ms": 370.8934300000237
+        },
+        "worker_compute": {
+          "mean_ms": 68.92246639788443,
+          "p95_ms": 190.94628020000067,
+          "max_ms": 369.79838599998516
+        }
+      }
+    }
+  ],
+  "simulated_seconds": 40.96666666666667,
+  "wall_seconds": 99.32386841000002,
+  "realtime_factor": 0.4124554079746466
+}

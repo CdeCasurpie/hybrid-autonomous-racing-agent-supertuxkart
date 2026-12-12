@@ -1,0 +1,17 @@
+{
+  "track": "lighthouse",
+  "kart": "amanda",
+  "num_karts": 5,
+  "laps": 1,
+  "difficulty": 2,
+  "seed": 187,
+  "player_slot": 0,
+  "width": 640,
+  "height": 360,
+  "tick_hz": 60,
+  "policy_hz": 30,
+  "rgb_hz": 30,
+  "quality": "sd",
+  "overlay": true,
+  "max_seconds": 125.0
+}

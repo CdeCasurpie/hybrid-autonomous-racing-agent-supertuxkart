@@ -1,0 +1,1776 @@
+{
+  "summary": {
+    "races": 96,
+    "finish_rate": 0.9895833333333334,
+    "mean_pos": 4.28125,
+    "win_rate": 0.375,
+    "podium_rate": 0.4791666666666667,
+    "rescues": 0.0,
+    "offtrack_s": 6.320486111111111,
+    "time": 179.14166666666665,
+    "positions": [
+      [
+        1,
+        36
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        7
+      ],
+      [
+        8,
+        27
+      ]
+    ]
+  },
+  "results": [
+    {
+      "finished": true,
+      "position": 1,
+      "track": "lighthouse",
+      "laps": 3,
+      "time": 108.9,
+      "stuck_out": false,
+      "dist": 2639.803955078125,
+      "rescues": 0,
+      "offtrack_s": 1.5333333333333334,
+      "race_id": "r777001_2_001",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 8,
+      "track": "snowmountain",
+      "laps": 3,
+      "time": 160.9,
+      "stuck_out": false,
+      "dist": 3441.621826171875,
+      "rescues": 0,
+      "offtrack_s": 0.0,
+      "race_id": "r777001_2_004",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 8,
+      "track": "fortmagma",
+      "laps": 3,
+      "time": 169.86666666666667,
+      "stuck_out": false,
+      "dist": 3258.741943359375,
+      "rescues": 0,
+      "offtrack_s": 8.033333333333333,
+      "race_id": "r777001_2_003",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 1,
+      "track": "abyss",
+      "laps": 3,
+      "time": 171.2,
+      "stuck_out": false,
+      "dist": 3786.138427734375,
+      "rescues": 0,
+      "offtrack_s": 0.0,
+      "race_id": "r777001_2_000",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 8,
+      "track": "abyss",
+      "laps": 3,
+      "time": 177.6,
+      "stuck_out": false,
+      "dist": 3786.298828125,
+      "rescues": 0,
+      "offtrack_s": 0.16666666666666666,
+      "race_id": "r777001_2_002",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 8,
+      "track": "gran_paradiso_island",
+      "laps": 3,
+      "time": 192.63333333333333,
+      "stuck_out": false,
+      "dist": 4292.6728515625,
+      "rescues": 0,
+      "offtrack_s": 0.2,
+      "race_id": "r777001_2_005",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 1,
+      "track": "olivermath",
+      "laps": 3,
+      "time": 71.93333333333334,
+      "stuck_out": false,
+      "dist": 1488.8204345703125,
+      "rescues": 0,
+      "offtrack_s": 0.6666666666666666,
+      "race_id": "r777001_2_012",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 8,
+      "track": "sandtrack",
+      "laps": 3,
+      "time": 235.83333333333334,
+      "stuck_out": false,
+      "dist": 4798.42578125,
+      "rescues": 0,
+      "offtrack_s": 18.9,
+      "race_id": "r777001_2_007",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 1,
+      "track": "volcano_island",
+      "laps": 3,
+      "time": 248.26666666666668,
+      "stuck_out": false,
+      "dist": 6200.93994140625,
+      "rescues": 0,
+      "offtrack_s": 0.0,
+      "race_id": "r777001_2_006",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 1,
+      "track": "candela_city",
+      "laps": 3,
+      "time": 132.33333333333334,
+      "stuck_out": false,
+      "dist": 3263.1787109375,
+      "rescues": 0,
+      "offtrack_s": 1.8666666666666667,
+      "race_id": "r777001_2_013",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 5,
+      "track": "zengarden",
+      "laps": 3,
+      "time": 103.33333333333333,
+      "stuck_out": false,
+      "dist": 2131.19140625,
+      "rescues": 0,
+      "offtrack_s": 5.3,
+      "race_id": "r777001_2_020",
+      "agent_rescues": 1,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 1
+      }
+    },
+    {
+      "finished": true,
+      "position": 1,
+      "track": "cornfield_crossing",
+      "laps": 3,
+      "time": 177.03333333333333,
+      "stuck_out": false,
+      "dist": 3792.2587890625,
+      "rescues": 0,
+      "offtrack_s": 0.0,
+      "race_id": "r777001_2_008",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 3,
+      "track": "minigolf",
+      "laps": 3,
+      "time": 119.86666666666666,
+      "stuck_out": false,
+      "dist": 2253.008544921875,
+      "rescues": 0,
+      "offtrack_s": 11.5,
+      "race_id": "r777001_2_015",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 5,
+      "track": "gran_paradiso_island",
+      "laps": 3,
+      "time": 196.73333333333332,
+      "stuck_out": false,
+      "dist": 4292.52294921875,
+      "rescues": 0,
+      "offtrack_s": 1.8666666666666667,
+      "race_id": "r777001_2_011",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 8,
+      "track": "cocoa_temple",
+      "laps": 3,
+      "time": 196.96666666666667,
+      "stuck_out": false,
+      "dist": 4345.15478515625,
+      "rescues": 0,
+      "offtrack_s": 28.5,
+      "race_id": "r777001_2_010",
+      "agent_rescues": 1,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 1
+      }
+    },
+    {
+      "finished": true,
+      "position": 8,
+      "track": "snowmountain",
+      "laps": 3,
+      "time": 269.26666666666665,
+      "stuck_out": false,
+      "dist": 3441.168701171875,
+      "rescues": 0,
+      "offtrack_s": 2.3333333333333335,
+      "race_id": "r777001_2_009",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 6,
+      "track": "minigolf",
+      "laps": 3,
+      "time": 130.6,
+      "stuck_out": false,
+      "dist": 2253.673828125,
+      "rescues": 0,
+      "offtrack_s": 17.233333333333334,
+      "race_id": "r777001_2_014",
+      "agent_rescues": 2,
+      "guards": {
+        "image": 0,
+        "speed": 1,
+        "offroad": 1
+      }
+    },
+    {
+      "finished": true,
+      "position": 1,
+      "track": "lighthouse",
+      "laps": 3,
+      "time": 115.8,
+      "stuck_out": false,
+      "dist": 2639.72607421875,
+      "rescues": 0,
+      "offtrack_s": 2.3666666666666667,
+      "race_id": "r777001_2_021",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 1,
+      "track": "candela_city",
+      "laps": 3,
+      "time": 130.26666666666668,
+      "stuck_out": false,
+      "dist": 3263.6728515625,
+      "rescues": 0,
+      "offtrack_s": 0.4,
+      "race_id": "r777001_2_016",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 2,
+      "track": "snowtuxpeak",
+      "laps": 3,
+      "time": 135.16666666666666,
+      "stuck_out": false,
+      "dist": 2978.2939453125,
+      "rescues": 0,
+      "offtrack_s": 14.533333333333333,
+      "race_id": "r777001_2_019",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 1,
+      "track": "ravenbridge_mansion",
+      "laps": 3,
+      "time": 175.66666666666666,
+      "stuck_out": false,
+      "dist": 4462.6416015625,
+      "rescues": 0,
+      "offtrack_s": 1.3333333333333333,
+      "race_id": "r777001_2_028",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 1,
+      "track": "hacienda",
+      "laps": 3,
+      "time": 154.6,
+      "stuck_out": false,
+      "dist": 3500.35302734375,
+      "rescues": 0,
+      "offtrack_s": 2.7666666666666666,
+      "race_id": "r777001_2_022",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 1,
+      "track": "abyss",
+      "laps": 3,
+      "time": 162.9,
+      "stuck_out": false,
+      "dist": 3786.527099609375,
+      "rescues": 0,
+      "offtrack_s": 0.23333333333333334,
+      "race_id": "r777001_2_018",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 8,
+      "track": "gran_paradiso_island",
+      "laps": 3,
+      "time": 203.36666666666667,
+      "stuck_out": false,
+      "dist": 4292.47314453125,
+      "rescues": 0,
+      "offtrack_s": 0.0,
+      "race_id": "r777001_2_023",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 8,
+      "track": "zengarden",
+      "laps": 3,
+      "time": 118.56666666666666,
+      "stuck_out": false,
+      "dist": 2131.428466796875,
+      "rescues": 0,
+      "offtrack_s": 11.633333333333333,
+      "race_id": "r777001_2_024",
+      "agent_rescues": 2,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 2
+      }
+    },
+    {
+      "finished": true,
+      "position": 7,
+      "track": "stk_enterprise",
+      "laps": 3,
+      "time": 221.46666666666667,
+      "stuck_out": false,
+      "dist": 4405.67919921875,
+      "rescues": 0,
+      "offtrack_s": 28.666666666666668,
+      "race_id": "r777001_2_017",
+      "agent_rescues": 4,
+      "guards": {
+        "image": 0,
+        "speed": 1,
+        "offroad": 3
+      }
+    },
+    {
+      "finished": true,
+      "position": 8,
+      "track": "snowmountain",
+      "laps": 3,
+      "time": 159.63333333333333,
+      "stuck_out": false,
+      "dist": 3441.39404296875,
+      "rescues": 0,
+      "offtrack_s": 0.0,
+      "race_id": "r777001_2_027",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 4,
+      "track": "lighthouse",
+      "laps": 3,
+      "time": 129.26666666666668,
+      "stuck_out": false,
+      "dist": 2639.98974609375,
+      "rescues": 0,
+      "offtrack_s": 11.733333333333333,
+      "race_id": "r777001_2_030",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 2,
+      "track": "minigolf",
+      "laps": 3,
+      "time": 122.96666666666667,
+      "stuck_out": false,
+      "dist": 2253.20458984375,
+      "rescues": 0,
+      "offtrack_s": 9.6,
+      "race_id": "r777001_2_031",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 5,
+      "track": "cocoa_temple",
+      "laps": 3,
+      "time": 171.6,
+      "stuck_out": false,
+      "dist": 4344.56103515625,
+      "rescues": 0,
+      "offtrack_s": 1.4666666666666666,
+      "race_id": "r777001_2_036",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 1,
+      "track": "volcano_island",
+      "laps": 3,
+      "time": 257.6666666666667,
+      "stuck_out": false,
+      "dist": 6201.4921875,
+      "rescues": 0,
+      "offtrack_s": 0.0,
+      "race_id": "r777001_2_029",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 1,
+      "track": "scotland",
+      "laps": 3,
+      "time": 158.93333333333334,
+      "stuck_out": false,
+      "dist": 3986.7294921875,
+      "rescues": 0,
+      "offtrack_s": 0.0,
+      "race_id": "r777001_2_025",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 4,
+      "track": "zengarden",
+      "laps": 3,
+      "time": 105.43333333333334,
+      "stuck_out": false,
+      "dist": 2131.2783203125,
+      "rescues": 0,
+      "offtrack_s": 8.233333333333333,
+      "race_id": "r777001_2_038",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 3,
+      "track": "cocoa_temple",
+      "laps": 3,
+      "time": 175.8,
+      "stuck_out": false,
+      "dist": 4344.9208984375,
+      "rescues": 0,
+      "offtrack_s": 1.0333333333333334,
+      "race_id": "r777001_2_032",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 8,
+      "track": "olivermath",
+      "laps": 3,
+      "time": 93.26666666666667,
+      "stuck_out": false,
+      "dist": 1489.2353515625,
+      "rescues": 0,
+      "offtrack_s": 15.866666666666667,
+      "race_id": "r777001_2_044",
+      "agent_rescues": 1,
+      "guards": {
+        "image": 1,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 7,
+      "track": "sandtrack",
+      "laps": 3,
+      "time": 172.46666666666667,
+      "stuck_out": false,
+      "dist": 3599.76611328125,
+      "rescues": 0,
+      "offtrack_s": 4.4,
+      "race_id": "r777001_2_039",
+      "agent_rescues": 1,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 1
+      }
+    },
+    {
+      "finished": true,
+      "position": 8,
+      "track": "xr591",
+      "laps": 3,
+      "time": 199.76666666666668,
+      "stuck_out": false,
+      "dist": 3723.613525390625,
+      "rescues": 0,
+      "offtrack_s": 13.333333333333334,
+      "race_id": "r777001_2_035",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 7,
+      "track": "black_forest",
+      "laps": 3,
+      "time": 368.8,
+      "stuck_out": false,
+      "dist": 7840.443359375,
+      "rescues": 0,
+      "offtrack_s": 6.933333333333334,
+      "race_id": "r777001_2_026",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 7,
+      "track": "stk_enterprise",
+      "laps": 3,
+      "time": 218.3,
+      "stuck_out": false,
+      "dist": 4405.283203125,
+      "rescues": 0,
+      "offtrack_s": 37.733333333333334,
+      "race_id": "r777001_2_037",
+      "agent_rescues": 3,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 3
+      }
+    },
+    {
+      "finished": true,
+      "position": 8,
+      "track": "fortmagma",
+      "laps": 3,
+      "time": 166.43333333333334,
+      "stuck_out": false,
+      "dist": 3258.5888671875,
+      "rescues": 0,
+      "offtrack_s": 6.8,
+      "race_id": "r777001_2_052",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 8,
+      "track": "fortmagma",
+      "laps": 3,
+      "time": 195.3,
+      "stuck_out": false,
+      "dist": 3258.692138671875,
+      "rescues": 0,
+      "offtrack_s": 40.7,
+      "race_id": "r777001_2_046",
+      "agent_rescues": 3,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 3
+      }
+    },
+    {
+      "finished": true,
+      "position": 2,
+      "track": "lighthouse",
+      "laps": 3,
+      "time": 117.86666666666666,
+      "stuck_out": false,
+      "dist": 2640.21240234375,
+      "rescues": 0,
+      "offtrack_s": 0.0,
+      "race_id": "r777001_2_047",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 8,
+      "track": "xr591",
+      "laps": 3,
+      "time": 249.9,
+      "stuck_out": false,
+      "dist": 3723.63037109375,
+      "rescues": 0,
+      "offtrack_s": 58.13333333333333,
+      "race_id": "r777001_2_033",
+      "agent_rescues": 2,
+      "guards": {
+        "image": 0,
+        "speed": 1,
+        "offroad": 1
+      }
+    },
+    {
+      "finished": true,
+      "position": 5,
+      "track": "snowmountain",
+      "laps": 3,
+      "time": 158.2,
+      "stuck_out": false,
+      "dist": 3441.183349609375,
+      "rescues": 0,
+      "offtrack_s": 0.16666666666666666,
+      "race_id": "r777001_2_045",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 1,
+      "track": "gran_paradiso_island",
+      "laps": 3,
+      "time": 181.9,
+      "stuck_out": false,
+      "dist": 4292.7333984375,
+      "rescues": 0,
+      "offtrack_s": 0.0,
+      "race_id": "r777001_2_034",
+      "agent_rescues": 1,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 1,
+      "track": "cocoa_temple",
+      "laps": 3,
+      "time": 162.36666666666667,
+      "stuck_out": false,
+      "dist": 4344.53125,
+      "rescues": 0,
+      "offtrack_s": 0.3333333333333333,
+      "race_id": "r777001_2_060",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 8,
+      "track": "cornfield_crossing",
+      "laps": 3,
+      "time": 183.06666666666666,
+      "stuck_out": false,
+      "dist": 3791.67333984375,
+      "rescues": 0,
+      "offtrack_s": 4.233333333333333,
+      "race_id": "r777001_2_054",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 1,
+      "track": "ravenbridge_mansion",
+      "laps": 3,
+      "time": 174.36666666666667,
+      "stuck_out": false,
+      "dist": 4463.1376953125,
+      "rescues": 0,
+      "offtrack_s": 1.3333333333333333,
+      "race_id": "r777001_2_055",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 8,
+      "track": "black_forest",
+      "laps": 3,
+      "time": 380.8,
+      "stuck_out": false,
+      "dist": 7840.8134765625,
+      "rescues": 0,
+      "offtrack_s": 0.23333333333333334,
+      "race_id": "r777001_2_040",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 2,
+      "track": "zengarden",
+      "laps": 3,
+      "time": 100.6,
+      "stuck_out": false,
+      "dist": 2132.222412109375,
+      "rescues": 0,
+      "offtrack_s": 8.033333333333333,
+      "race_id": "r777001_2_053",
+      "agent_rescues": 1,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 1
+      }
+    },
+    {
+      "finished": true,
+      "position": 1,
+      "track": "ravenbridge_mansion",
+      "laps": 3,
+      "time": 170.16666666666666,
+      "stuck_out": false,
+      "dist": 4462.8974609375,
+      "rescues": 0,
+      "offtrack_s": 6.7,
+      "race_id": "r777001_2_041",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 1,
+      "track": "snowtuxpeak",
+      "laps": 3,
+      "time": 130.33333333333334,
+      "stuck_out": false,
+      "dist": 2977.822021484375,
+      "rescues": 0,
+      "offtrack_s": 7.033333333333333,
+      "race_id": "r777001_2_068",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 7,
+      "track": "abyss",
+      "laps": 3,
+      "time": 180.26666666666668,
+      "stuck_out": false,
+      "dist": 3786.582763671875,
+      "rescues": 0,
+      "offtrack_s": 0.4666666666666667,
+      "race_id": "r777001_2_042",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 1,
+      "track": "candela_city",
+      "laps": 3,
+      "time": 136.0,
+      "stuck_out": false,
+      "dist": 3263.102294921875,
+      "rescues": 0,
+      "offtrack_s": 0.0,
+      "race_id": "r777001_2_048",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 6,
+      "track": "minigolf",
+      "laps": 3,
+      "time": 125.66666666666667,
+      "stuck_out": false,
+      "dist": 2253.05322265625,
+      "rescues": 0,
+      "offtrack_s": 13.6,
+      "race_id": "r777001_2_061",
+      "agent_rescues": 1,
+      "guards": {
+        "image": 0,
+        "speed": 1,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 3,
+      "track": "hacienda",
+      "laps": 3,
+      "time": 164.9,
+      "stuck_out": false,
+      "dist": 3499.717041015625,
+      "rescues": 0,
+      "offtrack_s": 4.8,
+      "race_id": "r777001_2_062",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 6,
+      "track": "snowmountain",
+      "laps": 3,
+      "time": 159.3,
+      "stuck_out": false,
+      "dist": 3441.5439453125,
+      "rescues": 0,
+      "offtrack_s": 0.8,
+      "race_id": "r777001_2_049",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 7,
+      "track": "gran_paradiso_island",
+      "laps": 3,
+      "time": 191.36666666666667,
+      "stuck_out": false,
+      "dist": 4292.54833984375,
+      "rescues": 0,
+      "offtrack_s": 0.0,
+      "race_id": "r777001_2_063",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 1,
+      "track": "olivermath",
+      "laps": 3,
+      "time": 65.76666666666667,
+      "stuck_out": false,
+      "dist": 1489.05126953125,
+      "rescues": 0,
+      "offtrack_s": 1.5,
+      "race_id": "r777001_2_069",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 6,
+      "track": "olivermath",
+      "laps": 3,
+      "time": 78.23333333333333,
+      "stuck_out": false,
+      "dist": 1488.7347412109375,
+      "rescues": 0,
+      "offtrack_s": 2.5,
+      "race_id": "r777001_2_056",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 1,
+      "track": "scotland",
+      "laps": 3,
+      "time": 149.13333333333333,
+      "stuck_out": false,
+      "dist": 3986.24267578125,
+      "rescues": 0,
+      "offtrack_s": 0.0,
+      "race_id": "r777001_2_076",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 3,
+      "track": "olivermath",
+      "laps": 3,
+      "time": 74.76666666666667,
+      "stuck_out": false,
+      "dist": 1488.86865234375,
+      "rescues": 0,
+      "offtrack_s": 2.7333333333333334,
+      "race_id": "r777001_2_064",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 1,
+      "track": "ravenbridge_mansion",
+      "laps": 3,
+      "time": 180.6,
+      "stuck_out": false,
+      "dist": 4462.7685546875,
+      "rescues": 0,
+      "offtrack_s": 3.3333333333333335,
+      "race_id": "r777001_2_050",
+      "agent_rescues": 1,
+      "guards": {
+        "image": 0,
+        "speed": 1,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": false,
+      "position": 8,
+      "track": "hacienda",
+      "laps": 3,
+      "time": 600.0,
+      "stuck_out": false,
+      "dist": 2679.26904296875,
+      "rescues": 0,
+      "offtrack_s": 8.033333333333333,
+      "race_id": "r777001_2_043",
+      "agent_rescues": 1,
+      "guards": {
+        "image": 1,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 1,
+      "track": "candela_city",
+      "laps": 3,
+      "time": 133.46666666666667,
+      "stuck_out": false,
+      "dist": 3263.230712890625,
+      "rescues": 0,
+      "offtrack_s": 0.1,
+      "race_id": "r777001_2_077",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 1,
+      "track": "candela_city",
+      "laps": 3,
+      "time": 131.76666666666668,
+      "stuck_out": false,
+      "dist": 3263.377685546875,
+      "rescues": 0,
+      "offtrack_s": 0.0,
+      "race_id": "r777001_2_084",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 8,
+      "track": "cornfield_crossing",
+      "laps": 3,
+      "time": 196.9,
+      "stuck_out": false,
+      "dist": 3791.852294921875,
+      "rescues": 0,
+      "offtrack_s": 21.466666666666665,
+      "race_id": "r777001_2_057",
+      "agent_rescues": 1,
+      "guards": {
+        "image": 0,
+        "speed": 1,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 1,
+      "track": "volcano_island",
+      "laps": 3,
+      "time": 241.63333333333333,
+      "stuck_out": false,
+      "dist": 6201.44189453125,
+      "rescues": 0,
+      "offtrack_s": 0.0,
+      "race_id": "r777001_2_070",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 1,
+      "track": "snowtuxpeak",
+      "laps": 3,
+      "time": 123.76666666666667,
+      "stuck_out": false,
+      "dist": 2977.99951171875,
+      "rescues": 0,
+      "offtrack_s": 1.0666666666666667,
+      "race_id": "r777001_2_051",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 1,
+      "track": "volcano_island",
+      "laps": 3,
+      "time": 255.53333333333333,
+      "stuck_out": false,
+      "dist": 6201.2265625,
+      "rescues": 0,
+      "offtrack_s": 0.0,
+      "race_id": "r777001_2_071",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 1,
+      "track": "fortmagma",
+      "laps": 3,
+      "time": 156.86666666666667,
+      "stuck_out": false,
+      "dist": 3258.557373046875,
+      "rescues": 0,
+      "offtrack_s": 3.1666666666666665,
+      "race_id": "r777001_2_072",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 1,
+      "track": "sandtrack",
+      "laps": 3,
+      "time": 156.4,
+      "stuck_out": false,
+      "dist": 3599.033203125,
+      "rescues": 0,
+      "offtrack_s": 0.5,
+      "race_id": "r777001_2_058",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 1,
+      "track": "hacienda",
+      "laps": 3,
+      "time": 147.66666666666666,
+      "stuck_out": false,
+      "dist": 3500.510986328125,
+      "rescues": 0,
+      "offtrack_s": 2.966666666666667,
+      "race_id": "r777001_2_085",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 8,
+      "track": "scotland",
+      "laps": 3,
+      "time": 173.4,
+      "stuck_out": false,
+      "dist": 3985.98779296875,
+      "rescues": 0,
+      "offtrack_s": 15.766666666666667,
+      "race_id": "r777001_2_092",
+      "agent_rescues": 1,
+      "guards": {
+        "image": 0,
+        "speed": 1,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 1,
+      "track": "ravenbridge_mansion",
+      "laps": 3,
+      "time": 177.4,
+      "stuck_out": false,
+      "dist": 4462.74169921875,
+      "rescues": 0,
+      "offtrack_s": 4.433333333333334,
+      "race_id": "r777001_2_078",
+      "agent_rescues": 1,
+      "guards": {
+        "image": 0,
+        "speed": 1,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 6,
+      "track": "stk_enterprise",
+      "laps": 3,
+      "time": 211.3,
+      "stuck_out": false,
+      "dist": 4405.513671875,
+      "rescues": 0,
+      "offtrack_s": 18.5,
+      "race_id": "r777001_2_065",
+      "agent_rescues": 1,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 1
+      }
+    },
+    {
+      "finished": true,
+      "position": 6,
+      "track": "abyss",
+      "laps": 3,
+      "time": 185.36666666666667,
+      "stuck_out": false,
+      "dist": 3786.48046875,
+      "rescues": 0,
+      "offtrack_s": 0.0,
+      "race_id": "r777001_2_059",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 1,
+      "track": "stk_enterprise",
+      "laps": 3,
+      "time": 190.2,
+      "stuck_out": false,
+      "dist": 4405.7158203125,
+      "rescues": 0,
+      "offtrack_s": 16.3,
+      "race_id": "r777001_2_079",
+      "agent_rescues": 2,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 2
+      }
+    },
+    {
+      "finished": true,
+      "position": 5,
+      "track": "cornfield_crossing",
+      "laps": 3,
+      "time": 180.2,
+      "stuck_out": false,
+      "dist": 3792.0380859375,
+      "rescues": 0,
+      "offtrack_s": 0.8,
+      "race_id": "r777001_2_066",
+      "agent_rescues": 1,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 8,
+      "track": "xr591",
+      "laps": 3,
+      "time": 203.43333333333334,
+      "stuck_out": false,
+      "dist": 3724.11376953125,
+      "rescues": 0,
+      "offtrack_s": 5.466666666666667,
+      "race_id": "r777001_2_080",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 1,
+      "track": "minigolf",
+      "laps": 3,
+      "time": 115.6,
+      "stuck_out": false,
+      "dist": 2253.478759765625,
+      "rescues": 0,
+      "offtrack_s": 9.166666666666666,
+      "race_id": "r777001_2_067",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 8,
+      "track": "xr591",
+      "laps": 3,
+      "time": 238.8,
+      "stuck_out": false,
+      "dist": 3723.486083984375,
+      "rescues": 0,
+      "offtrack_s": 2.1666666666666665,
+      "race_id": "r777001_2_093",
+      "agent_rescues": 1,
+      "guards": {
+        "image": 0,
+        "speed": 1,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 5,
+      "track": "sandtrack",
+      "laps": 3,
+      "time": 167.96666666666667,
+      "stuck_out": false,
+      "dist": 3599.183837890625,
+      "rescues": 0,
+      "offtrack_s": 0.36666666666666664,
+      "race_id": "r777001_2_086",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 8,
+      "track": "sandtrack",
+      "laps": 3,
+      "time": 193.73333333333332,
+      "stuck_out": false,
+      "dist": 3599.55810546875,
+      "rescues": 0,
+      "offtrack_s": 16.066666666666666,
+      "race_id": "r777001_2_073",
+      "agent_rescues": 2,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 2
+      }
+    },
+    {
+      "finished": true,
+      "position": 5,
+      "track": "scotland",
+      "laps": 3,
+      "time": 165.0,
+      "stuck_out": false,
+      "dist": 3986.4599609375,
+      "rescues": 0,
+      "offtrack_s": 0.6666666666666666,
+      "race_id": "r777001_2_074",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 8,
+      "track": "snowtuxpeak",
+      "laps": 3,
+      "time": 170.23333333333332,
+      "stuck_out": false,
+      "dist": 3008.587646484375,
+      "rescues": 0,
+      "offtrack_s": 12.0,
+      "race_id": "r777001_2_087",
+      "agent_rescues": 1,
+      "guards": {
+        "image": 1,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 1,
+      "track": "scotland",
+      "laps": 3,
+      "time": 153.36666666666667,
+      "stuck_out": false,
+      "dist": 3986.887451171875,
+      "rescues": 0,
+      "offtrack_s": 0.0,
+      "race_id": "r777001_2_088",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 2,
+      "track": "lighthouse",
+      "laps": 3,
+      "time": 117.0,
+      "stuck_out": false,
+      "dist": 2640.1416015625,
+      "rescues": 0,
+      "offtrack_s": 0.9,
+      "race_id": "r777001_2_082",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 3,
+      "track": "cornfield_crossing",
+      "laps": 3,
+      "time": 174.66666666666666,
+      "stuck_out": false,
+      "dist": 3792.25341796875,
+      "rescues": 0,
+      "offtrack_s": 0.43333333333333335,
+      "race_id": "r777001_2_094",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 1,
+      "track": "fortmagma",
+      "laps": 3,
+      "time": 150.5,
+      "stuck_out": false,
+      "dist": 3259.029296875,
+      "rescues": 0,
+      "offtrack_s": 2.033333333333333,
+      "race_id": "r777001_2_095",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 8,
+      "track": "cocoa_temple",
+      "laps": 3,
+      "time": 181.53333333333333,
+      "stuck_out": false,
+      "dist": 4344.88623046875,
+      "rescues": 0,
+      "offtrack_s": 1.9333333333333333,
+      "race_id": "r777001_2_081",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 7,
+      "track": "black_forest",
+      "laps": 3,
+      "time": 373.56666666666666,
+      "stuck_out": false,
+      "dist": 7841.919921875,
+      "rescues": 0,
+      "offtrack_s": 11.7,
+      "race_id": "r777001_2_075",
+      "agent_rescues": 1,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 1
+      }
+    },
+    {
+      "finished": true,
+      "position": 1,
+      "track": "hacienda",
+      "laps": 3,
+      "time": 150.0,
+      "stuck_out": false,
+      "dist": 3500.45849609375,
+      "rescues": 0,
+      "offtrack_s": 6.266666666666667,
+      "race_id": "r777001_2_089",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 6,
+      "track": "snowtuxpeak",
+      "laps": 3,
+      "time": 140.03333333333333,
+      "stuck_out": false,
+      "dist": 2978.389404296875,
+      "rescues": 0,
+      "offtrack_s": 7.733333333333333,
+      "race_id": "r777001_2_083",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 8,
+      "track": "black_forest",
+      "laps": 3,
+      "time": 371.26666666666665,
+      "stuck_out": false,
+      "dist": 7840.3349609375,
+      "rescues": 0,
+      "offtrack_s": 1.7333333333333334,
+      "race_id": "r777001_2_090",
+      "agent_rescues": 0,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    },
+    {
+      "finished": true,
+      "position": 8,
+      "track": "black_forest",
+      "laps": 3,
+      "time": 376.76666666666665,
+      "stuck_out": false,
+      "dist": 7840.505859375,
+      "rescues": 0,
+      "offtrack_s": 1.2333333333333334,
+      "race_id": "r777001_2_091",
+      "agent_rescues": 1,
+      "guards": {
+        "image": 0,
+        "speed": 0,
+        "offroad": 0
+      }
+    }
+  ]
+}

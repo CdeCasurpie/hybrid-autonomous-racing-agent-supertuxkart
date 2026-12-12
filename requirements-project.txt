@@ -1,0 +1,5 @@
+# Install the course toolkit separately with MarioKar/install.py.
+torch
+torchvision
+opencv-python-headless
+pytest>=8,<10

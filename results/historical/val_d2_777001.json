@@ -1,0 +1,962 @@
+[
+ {
+  "id": "r777001_2_000",
+  "track": "abyss",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   7
+  ],
+  "seed": 1516498075
+ },
+ {
+  "id": "r777001_2_001",
+  "track": "lighthouse",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   4
+  ],
+  "seed": 859847919
+ },
+ {
+  "id": "r777001_2_002",
+  "track": "abyss",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   4
+  ],
+  "seed": 1750561499
+ },
+ {
+  "id": "r777001_2_003",
+  "track": "fortmagma",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   4
+  ],
+  "seed": 274931243
+ },
+ {
+  "id": "r777001_2_004",
+  "track": "snowmountain",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   0
+  ],
+  "seed": 1369109609
+ },
+ {
+  "id": "r777001_2_005",
+  "track": "gran_paradiso_island",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   3
+  ],
+  "seed": 1723525454
+ },
+ {
+  "id": "r777001_2_006",
+  "track": "volcano_island",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   4
+  ],
+  "seed": 1013183396
+ },
+ {
+  "id": "r777001_2_007",
+  "track": "sandtrack",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   7
+  ],
+  "seed": 866679533
+ },
+ {
+  "id": "r777001_2_008",
+  "track": "cornfield_crossing",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   1
+  ],
+  "seed": 660251868
+ },
+ {
+  "id": "r777001_2_009",
+  "track": "snowmountain",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   6
+  ],
+  "seed": 885276135
+ },
+ {
+  "id": "r777001_2_010",
+  "track": "cocoa_temple",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   5
+  ],
+  "seed": 1611490627
+ },
+ {
+  "id": "r777001_2_011",
+  "track": "gran_paradiso_island",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   0
+  ],
+  "seed": 589552196
+ },
+ {
+  "id": "r777001_2_012",
+  "track": "olivermath",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   4
+  ],
+  "seed": 668991344
+ },
+ {
+  "id": "r777001_2_013",
+  "track": "candela_city",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   0
+  ],
+  "seed": 813776700
+ },
+ {
+  "id": "r777001_2_014",
+  "track": "minigolf",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   4
+  ],
+  "seed": 1684445218
+ },
+ {
+  "id": "r777001_2_015",
+  "track": "minigolf",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   3
+  ],
+  "seed": 1039431004
+ },
+ {
+  "id": "r777001_2_016",
+  "track": "candela_city",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   3
+  ],
+  "seed": 1783645553
+ },
+ {
+  "id": "r777001_2_017",
+  "track": "stk_enterprise",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   4
+  ],
+  "seed": 1157384229
+ },
+ {
+  "id": "r777001_2_018",
+  "track": "abyss",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   5
+  ],
+  "seed": 97340799
+ },
+ {
+  "id": "r777001_2_019",
+  "track": "snowtuxpeak",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   2
+  ],
+  "seed": 835111313
+ },
+ {
+  "id": "r777001_2_020",
+  "track": "zengarden",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   3
+  ],
+  "seed": 492644468
+ },
+ {
+  "id": "r777001_2_021",
+  "track": "lighthouse",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   5
+  ],
+  "seed": 579361711
+ },
+ {
+  "id": "r777001_2_022",
+  "track": "hacienda",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   2
+  ],
+  "seed": 679486325
+ },
+ {
+  "id": "r777001_2_023",
+  "track": "gran_paradiso_island",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   4
+  ],
+  "seed": 1873902500
+ },
+ {
+  "id": "r777001_2_024",
+  "track": "zengarden",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   0
+  ],
+  "seed": 1186854831
+ },
+ {
+  "id": "r777001_2_025",
+  "track": "scotland",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   6
+  ],
+  "seed": 927950003
+ },
+ {
+  "id": "r777001_2_026",
+  "track": "black_forest",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   4
+  ],
+  "seed": 954917165
+ },
+ {
+  "id": "r777001_2_027",
+  "track": "snowmountain",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   5
+  ],
+  "seed": 121405383
+ },
+ {
+  "id": "r777001_2_028",
+  "track": "ravenbridge_mansion",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   0
+  ],
+  "seed": 507782595
+ },
+ {
+  "id": "r777001_2_029",
+  "track": "volcano_island",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   3
+  ],
+  "seed": 683626567
+ },
+ {
+  "id": "r777001_2_030",
+  "track": "lighthouse",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   2
+  ],
+  "seed": 1681523834
+ },
+ {
+  "id": "r777001_2_031",
+  "track": "minigolf",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   1
+  ],
+  "seed": 1022457305
+ },
+ {
+  "id": "r777001_2_032",
+  "track": "cocoa_temple",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   7
+  ],
+  "seed": 698003377
+ },
+ {
+  "id": "r777001_2_033",
+  "track": "xr591",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   7
+  ],
+  "seed": 616187270
+ },
+ {
+  "id": "r777001_2_034",
+  "track": "gran_paradiso_island",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   1
+  ],
+  "seed": 1160199629
+ },
+ {
+  "id": "r777001_2_035",
+  "track": "xr591",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   1
+  ],
+  "seed": 116388367
+ },
+ {
+  "id": "r777001_2_036",
+  "track": "cocoa_temple",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   3
+  ],
+  "seed": 1407036669
+ },
+ {
+  "id": "r777001_2_037",
+  "track": "stk_enterprise",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   6
+  ],
+  "seed": 286035199
+ },
+ {
+  "id": "r777001_2_038",
+  "track": "zengarden",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   5
+  ],
+  "seed": 1598433784
+ },
+ {
+  "id": "r777001_2_039",
+  "track": "sandtrack",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   6
+  ],
+  "seed": 749542993
+ },
+ {
+  "id": "r777001_2_040",
+  "track": "black_forest",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   4
+  ],
+  "seed": 276029372
+ },
+ {
+  "id": "r777001_2_041",
+  "track": "ravenbridge_mansion",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   7
+  ],
+  "seed": 1688421212
+ },
+ {
+  "id": "r777001_2_042",
+  "track": "abyss",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   3
+  ],
+  "seed": 1430196206
+ },
+ {
+  "id": "r777001_2_043",
+  "track": "hacienda",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   5
+  ],
+  "seed": 937302134
+ },
+ {
+  "id": "r777001_2_044",
+  "track": "olivermath",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   5
+  ],
+  "seed": 1455189987
+ },
+ {
+  "id": "r777001_2_045",
+  "track": "snowmountain",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   3
+  ],
+  "seed": 338727301
+ },
+ {
+  "id": "r777001_2_046",
+  "track": "fortmagma",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   6
+  ],
+  "seed": 1955937709
+ },
+ {
+  "id": "r777001_2_047",
+  "track": "lighthouse",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   0
+  ],
+  "seed": 1491172325
+ },
+ {
+  "id": "r777001_2_048",
+  "track": "candela_city",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   0
+  ],
+  "seed": 1363636375
+ },
+ {
+  "id": "r777001_2_049",
+  "track": "snowmountain",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   6
+  ],
+  "seed": 1683290547
+ },
+ {
+  "id": "r777001_2_050",
+  "track": "ravenbridge_mansion",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   6
+  ],
+  "seed": 1552656589
+ },
+ {
+  "id": "r777001_2_051",
+  "track": "snowtuxpeak",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   5
+  ],
+  "seed": 499254240
+ },
+ {
+  "id": "r777001_2_052",
+  "track": "fortmagma",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   6
+  ],
+  "seed": 341160626
+ },
+ {
+  "id": "r777001_2_053",
+  "track": "zengarden",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   7
+  ],
+  "seed": 860543876
+ },
+ {
+  "id": "r777001_2_054",
+  "track": "cornfield_crossing",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   2
+  ],
+  "seed": 841760218
+ },
+ {
+  "id": "r777001_2_055",
+  "track": "ravenbridge_mansion",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   4
+  ],
+  "seed": 98808885
+ },
+ {
+  "id": "r777001_2_056",
+  "track": "olivermath",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   4
+  ],
+  "seed": 2029360226
+ },
+ {
+  "id": "r777001_2_057",
+  "track": "cornfield_crossing",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   3
+  ],
+  "seed": 1635469702
+ },
+ {
+  "id": "r777001_2_058",
+  "track": "sandtrack",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   4
+  ],
+  "seed": 290669526
+ },
+ {
+  "id": "r777001_2_059",
+  "track": "abyss",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   1
+  ],
+  "seed": 2009257241
+ },
+ {
+  "id": "r777001_2_060",
+  "track": "cocoa_temple",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   4
+  ],
+  "seed": 729802959
+ },
+ {
+  "id": "r777001_2_061",
+  "track": "minigolf",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   6
+  ],
+  "seed": 86012703
+ },
+ {
+  "id": "r777001_2_062",
+  "track": "hacienda",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   2
+  ],
+  "seed": 1807928594
+ },
+ {
+  "id": "r777001_2_063",
+  "track": "gran_paradiso_island",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   7
+  ],
+  "seed": 719748028
+ },
+ {
+  "id": "r777001_2_064",
+  "track": "olivermath",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   5
+  ],
+  "seed": 1305870823
+ },
+ {
+  "id": "r777001_2_065",
+  "track": "stk_enterprise",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   0
+  ],
+  "seed": 1139034372
+ },
+ {
+  "id": "r777001_2_066",
+  "track": "cornfield_crossing",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   3
+  ],
+  "seed": 1619097113
+ },
+ {
+  "id": "r777001_2_067",
+  "track": "minigolf",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   4
+  ],
+  "seed": 108445375
+ },
+ {
+  "id": "r777001_2_068",
+  "track": "snowtuxpeak",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   1
+  ],
+  "seed": 1877184470
+ },
+ {
+  "id": "r777001_2_069",
+  "track": "olivermath",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   1
+  ],
+  "seed": 1539610207
+ },
+ {
+  "id": "r777001_2_070",
+  "track": "volcano_island",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   2
+  ],
+  "seed": 1039615089
+ },
+ {
+  "id": "r777001_2_071",
+  "track": "volcano_island",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   0
+  ],
+  "seed": 377603753
+ },
+ {
+  "id": "r777001_2_072",
+  "track": "fortmagma",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   4
+  ],
+  "seed": 61882076
+ },
+ {
+  "id": "r777001_2_073",
+  "track": "sandtrack",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   6
+  ],
+  "seed": 923782229
+ },
+ {
+  "id": "r777001_2_074",
+  "track": "scotland",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   1
+  ],
+  "seed": 1690359010
+ },
+ {
+  "id": "r777001_2_075",
+  "track": "black_forest",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   3
+  ],
+  "seed": 1584186218
+ },
+ {
+  "id": "r777001_2_076",
+  "track": "scotland",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   5
+  ],
+  "seed": 1909867914
+ },
+ {
+  "id": "r777001_2_077",
+  "track": "candela_city",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   3
+  ],
+  "seed": 1628560867
+ },
+ {
+  "id": "r777001_2_078",
+  "track": "ravenbridge_mansion",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   1
+  ],
+  "seed": 582197393
+ },
+ {
+  "id": "r777001_2_079",
+  "track": "stk_enterprise",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   3
+  ],
+  "seed": 1041776578
+ },
+ {
+  "id": "r777001_2_080",
+  "track": "xr591",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   2
+  ],
+  "seed": 2086628764
+ },
+ {
+  "id": "r777001_2_081",
+  "track": "cocoa_temple",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   0
+  ],
+  "seed": 1780936548
+ },
+ {
+  "id": "r777001_2_082",
+  "track": "lighthouse",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   4
+  ],
+  "seed": 2109957904
+ },
+ {
+  "id": "r777001_2_083",
+  "track": "snowtuxpeak",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   1
+  ],
+  "seed": 2009144885
+ },
+ {
+  "id": "r777001_2_084",
+  "track": "candela_city",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   2
+  ],
+  "seed": 1173857995
+ },
+ {
+  "id": "r777001_2_085",
+  "track": "hacienda",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   0
+  ],
+  "seed": 1494159763
+ },
+ {
+  "id": "r777001_2_086",
+  "track": "sandtrack",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   2
+  ],
+  "seed": 611588000
+ },
+ {
+  "id": "r777001_2_087",
+  "track": "snowtuxpeak",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   7
+  ],
+  "seed": 967318129
+ },
+ {
+  "id": "r777001_2_088",
+  "track": "scotland",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   6
+  ],
+  "seed": 961342388
+ },
+ {
+  "id": "r777001_2_089",
+  "track": "hacienda",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   2
+  ],
+  "seed": 944793159
+ },
+ {
+  "id": "r777001_2_090",
+  "track": "black_forest",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   7
+  ],
+  "seed": 817042060
+ },
+ {
+  "id": "r777001_2_091",
+  "track": "black_forest",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   1
+  ],
+  "seed": 249137747
+ },
+ {
+  "id": "r777001_2_092",
+  "track": "scotland",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   3
+  ],
+  "seed": 182385792
+ },
+ {
+  "id": "r777001_2_093",
+  "track": "xr591",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   6
+  ],
+  "seed": 1156997242
+ },
+ {
+  "id": "r777001_2_094",
+  "track": "cornfield_crossing",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   5
+  ],
+  "seed": 1713261892
+ },
+ {
+  "id": "r777001_2_095",
+  "track": "fortmagma",
+  "laps": 3,
+  "difficulty": 2,
+  "slots": [
+   6
+  ],
+  "seed": 1990348322
+ }
+]
